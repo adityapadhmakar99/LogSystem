@@ -1,0 +1,60 @@
+# Compiled class files
+*.class
+
+# Log files
+*.log
+logs/
+
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+pom.xml.versionsBackup
+
+# Build output
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# IDE specific files
+## IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+
+## Eclipse
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+## NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+## VS Code
+.vscode/
+
+# System Files
+.DS_Store
+Thumbs.db
+
+# Local configuration files (exclude but keep example)
+application*.yml
+!src/main/resources/application.yml.example
+
+# Local development files
+*.swp
+*.swo
+*~
+
+# Kotlin
+.kotlin
